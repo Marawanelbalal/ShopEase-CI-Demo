@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-heading">
+{% if user %}
+    <h2>{{ user.name }}</h2>
+    <div class="profile-card">
+        <p><strong>User ID:</strong> {{ user.id }}</p>
+        <p><strong>Email:</strong> {{ user.email }}</p>
+    </div>
+{% else %}
+    <h2>User Not Found</h2>
+    <p>No user exists with the requested ID.</p>
+{% endif %}
+    <a class="back-link" href="{{ url_for('user.list_users') }}">Back to Users</a>
+</section>
+{% endblock %}

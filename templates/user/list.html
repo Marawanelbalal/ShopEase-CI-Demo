@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-heading">
+    <h2>All Users</h2>
+    <p>Select a user to view their profile.</p>
+</section>
+<ul class="item-list">
+{% for u in users %}
+    <li><span>{{ u.name }}</span><a href="{{ url_for('user.view_user', id=u.id) }}">View Profile</a></li>
+{% endfor %}
+</ul>
+{% endblock %}

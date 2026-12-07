@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-heading">
+    <h2>Available Products</h2>
+    <p>Here are the products currently available in ShopEase.</p>
+</section>
+<ul class="item-list">
+{% for p in products %}
+    <li><span>{{ p.name }}</span><strong>${{ "%.2f"|format(p.price) }}</strong></li>
+{% endfor %}
+</ul>
+{% endblock %}
