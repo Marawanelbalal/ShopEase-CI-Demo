@@ -3,6 +3,6 @@ def calculate_total(price, discount):
 
 
 def test_calculate_total():
-    result = calculate_total(100, 10)
+    result = calculate_total(100, 20)
 
-    assert result == 90
+    assert result == 80
